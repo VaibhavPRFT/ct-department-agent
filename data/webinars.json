@@ -3,7 +3,9 @@
     "eyebrow": "Royal Cyber · commercetools + MetafyAI",
     "title": "Webinar Series Tracker",
     "summary": "12 Wednesday sessions, Oct 7, 2026 to Feb 3, 2027. Fabric format: 5 named traps, THE FIX, FROM THE FIELD, complimentary assessment close.",
-    "updated": "Updated Sep 28, 2026"
+    "updated": "Updated Nov 29, 2026",
+    "asOf": "2026-11-29",
+    "note": "Sessions #1–#7 (Oct 7 – Nov 18) are past, but registrations, attendance, MQLs and assessments have not been logged yet, so they show as Results pending. Next up: Session #8, Wed Dec 2 (5 B2B Portal Traps). Weekly tabs stop at Wk02; re-run agent/import_webinars.py with the latest tracker workbook to publish Wk03 onward."
   },
   "sessions": [
     {
@@ -20,7 +22,7 @@
       "attended": 0,
       "mqls": 0,
       "assessments": 0,
-      "health": "On Track",
+      "health": "Results pending",
       "speakers": {
         "executive": "Pending",
         "practice": "Pending",
@@ -47,7 +49,7 @@
       "attended": 0,
       "mqls": 0,
       "assessments": 0,
-      "health": "On Track",
+      "health": "Results pending",
       "speakers": {
         "executive": "Pending",
         "practice": "Pending",
@@ -74,7 +76,7 @@
       "attended": 0,
       "mqls": 0,
       "assessments": 0,
-      "health": "On Track",
+      "health": "Results pending",
       "speakers": {
         "executive": "Pending",
         "practice": "Pending",
@@ -101,7 +103,7 @@
       "attended": 0,
       "mqls": 0,
       "assessments": 0,
-      "health": "On Track",
+      "health": "Results pending",
       "speakers": {
         "executive": "Pending",
         "practice": "Pending",
@@ -128,7 +130,7 @@
       "attended": 0,
       "mqls": 0,
       "assessments": 0,
-      "health": "On Track",
+      "health": "Results pending",
       "speakers": {
         "executive": "Pending",
         "practice": "Pending",
@@ -155,7 +157,7 @@
       "attended": 0,
       "mqls": 0,
       "assessments": 0,
-      "health": "On Track",
+      "health": "Results pending",
       "speakers": {
         "executive": "Pending",
         "practice": "Pending",
@@ -182,7 +184,7 @@
       "attended": 0,
       "mqls": 0,
       "assessments": 0,
-      "health": "On Track",
+      "health": "Results pending",
       "speakers": {
         "executive": "Pending",
         "practice": "Pending",

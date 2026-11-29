@@ -29,6 +29,11 @@ export default function WebinarsPage() {
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink-soft">
             {meta.summary} · {meta.updated}
           </p>
+          {meta.note ? (
+            <p className="mt-4 max-w-3xl rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-xs text-amber-800">
+              {meta.note}
+            </p>
+          ) : null}
           <div className="mt-6 flex flex-wrap gap-6">
             {stats.map((s, i) => (
               <div key={i} className="flex flex-col">

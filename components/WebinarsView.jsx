@@ -173,6 +173,14 @@ function Week({ week }) {
 export default function WebinarsView({ data }) {
   const [active, setActive] = useState(0);
   const week = data.weeks[active];
+  const asOf = data.meta?.asOf;
+  const nextN = asOf ? data.sessions.find((s) => s.date >= asOf)?.n : undefined;
+  const phase = (s) => {
+    if (!asOf) return null;
+    if (s.date < asOf) return { label: "Past", cls: "border-slate-200 bg-slate-50 text-slate-500" };
+    if (s.n === nextN) return { label: "Next up", cls: "border-brand-200 bg-brand-50 text-brand-700" };
+    return { label: "Upcoming", cls: "border-slate-200 bg-white text-ink-soft" };
+  };
 
   return (
     <div className="container-page pb-12">
@@ -207,7 +215,14 @@ export default function WebinarsView({ data }) {
                   <td className="text-xs">
                     {s.registered} / {s.regTarget}
                   </td>
-                  <td className="text-xs">{s.health}</td>
+                  <td className="text-xs">
+                    {phase(s) ? (
+                      <span className={"pill mb-1 block w-fit whitespace-nowrap " + phase(s).cls}>
+                        {phase(s).label}
+                      </span>
+                    ) : null}
+                    {s.health}
+                  </td>
                 </tr>
               ))}
             </tbody>

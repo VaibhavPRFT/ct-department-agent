@@ -2,7 +2,7 @@
   "meta": {
     "title": "commercetools Trend and Content Opportunities",
     "intro": "A weekly read for content marketers, solution architects, commerce leads, and product marketers: the signals worth acting on across Sphere, AgenticLift, AI Hub, Composable Commerce, Checkout, Connect, and the Commerce MCP — each tied to a dated release, event, or roadmap item.",
-    "generated": "Generated November 16, 2026 · includes commercetools Monthly (September & October) and the November Partner Newsletter",
+    "generated": "Generated November 29, 2026 · adds commercetools release notes through Nov 24, DXL × Meta Muse, and upcoming events (Tech for Retail, B2B Online Europe, NRF 2027) on top of the November Partner Newsletter",
     "breakout": "Autonomous Commerce & Sphere",
     "lookbackWindow": "90 days",
     "focus": "Agentic AI · Composable / MACH · B2B & Checkout"
@@ -10,7 +10,7 @@
   "royalCyberEvents": [
     {
       "event": "Webinar #8 — 5 B2B Portal Traps That Kill Manufacturer & Distributor Digital Sales",
-      "when": "Wed Dec 2, 2026 · Online",
+      "when": "Wed Dec 2, 2026 · Online · next up",
       "focus": "B2B portal patterns for manufacturers and distributors on commercetools; offer: B2B Portal Trap Assessment.",
       "register": "https://www.royalcyber.com/webinar/"
     },
@@ -35,6 +35,26 @@
   ],
   "trends": [
     {
+      "title": "AI shopping agents reach real retailers: Meta Muse and Google carts",
+      "body": "Agentic commerce moved from protocol talk to named merchants this month. DXL Group (big & tall menswear) is now reachable through Meta's AI shopping agent Muse with commercetools (announced Nov 23), and commercetools now markets dedicated \"Meta Muse for Merchants\" and \"Google Universal Cart\" offers. Underneath, AI Hub added the Google UCP cart capability (Nov 3), so agents on Google surfaces can build and manage carts before checkout. For SIs the question from retailers shifts from \"should we?\" to \"how fast can our catalog be agent-ready?\"",
+      "badges": [
+        "AI relevance",
+        "Enterprise relevance",
+        "SI / partner impact"
+      ],
+      "rank": 1
+    },
+    {
+      "title": "Agent accountability goes into the platform: attribution, logs, audit",
+      "body": "The Nov 18 Change History release records which agent (Promotions, Product Enrichment, Intake) or the Managed Commerce MCP made each change, and Platform Insights now carries AI Hub logs (Nov 10). That is the governance story enterprise buyers ask for before they let agents touch prices or orders. It also comes with deprecations on Feb 16, 2027 that delivery teams need to plan for.",
+      "badges": [
+        "AI relevance",
+        "Enterprise relevance",
+        "Validation still human-in-the-loop"
+      ],
+      "rank": 2
+    },
+    {
       "title": "Merchant Center agents go GA: Promotions & Intake",
       "body": "Two operational agents left early access within a week: the Promotions Agent (Aug 31) builds cart/product discounts and codes from natural language, and the B2B Intake Agent (Aug 28) turns unstructured orders into commerce orders. Paired with the new AgentSphere workbench — builder, registry and governance with audit trails and a kill switch — autonomous commerce is moving from keynote to day-to-day merchandising and order operations.",
       "badges": [
@@ -42,10 +62,10 @@
         "Enterprise relevance",
         "Validation still human-in-the-loop"
       ],
-      "rank": 1
+      "rank": 3
     },
     {
-      "rank": 2,
+      "rank": 4,
       "title": "Integration leaves the critical path: Commerce Integration Layer + commercetools for Builders",
       "body": "The Commerce Integration Layer is now generally available: one hosted Experience API for storefronts, mobile apps and AI agents, maintained by commercetools and included with commercetools Sphere at no extra cost, with Experience MCP to follow. A new Commerce Integration Layer skill in commercetools for Builders helps teams implement it through AI-assisted development, alongside the Migrations, Foundations and Integrations skills (Sep 29). Together they target the main reasons enterprises delay a move to commercetools: integration effort, foundation risk and migration discovery. commercetools' partner message is explicit: stop building a separate BFF for every client and put the effort into frontend, vertical expertise, business logic and custom extensions.",
       "badges": [
@@ -55,7 +75,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 5,
       "title": "Customer proof: wholesale & B2B distribution move to commercetools through partner-led bake-offs",
       "body": "The November Partner Newsletter lists four new wins, two of them B2B wholesale. FEGIME (45 independent German electrical wholesalers, ~160 locations, 4M SKUs) signed on Oct 28, 2026 to replace a self-built platform after partner Basecom ran a three-day hackathon connecting ERP, customer data, orders, prices and warehouse end to end. Plieger (Dutch sanitary/heating wholesaler, ~70 Plieger Express locations) picked iO and commercetools after a multi-partner RFP for a new B2B platform going live in 2027. On the retail side, ETAM Group (ETAM, Maison 123, Undiz) is replacing its legacy platform, and Theisen's (Iowa home, farm & auto retailer) targets a February 2027 go-live with store-level pricing and inventory. The pattern for SIs: short, working proofs of value win wholesale deals.",
       "badges": [
@@ -70,10 +90,10 @@
       "badges": [
         "Enterprise relevance"
       ],
-      "rank": 4
+      "rank": 6
     },
     {
-      "rank": 5,
+      "rank": 7,
       "title": "Autonomous Commerce becomes a category — and Sphere is the platform",
       "body": "The dominant signal of the window. On June 9 (Boston), commercetools declared \"Autonomous Commerce\" the next era — AI systems that sense, decide and act in real time across pricing, inventory, promotions and fulfillment — and unveiled commercetools Sphere, an AI-native platform pairing a headless foundation with agent governance (identity, scope, human approval). Sphere already powers $100B+ in annualized GMV at under 60ms. MosAIc, a multi-agent ops tool, previewed at Shoptalk Europe.",
       "badges": [
@@ -82,7 +102,7 @@
       ]
     },
     {
-      "rank": 6,
+      "rank": 8,
       "title": "Agentic shopping channels: AgenticLift + AI Hub",
       "body": "AgenticLift (Q1) gives brands on other platforms a fully managed AI commerce layer — connecting catalog, pricing and transactions to consumer AI channels without replatforming. AI Hub now supports UCP product feeds and checkout inside Google's Gemini, and commercetools backs Stripe's Agentic Commerce Suite. The Agent Gateway exposes commerce to AI agents safely.",
       "badges": [
@@ -91,7 +111,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 9,
       "title": "AI-assisted data modeling shortens replatforming",
       "body": "Smart Data Modeler uses GenAI to ingest CSV/JSON/XLSX and instantly propose a product data model with human-in-the-loop review — directly easing migrations off rigid platforms like SAP, Adobe and Salesforce. Paired with a 100MB / 500,000-row Import API and a new \"partially imported\" status, it makes catalog onboarding materially faster. commercetools is now promoting it in a dedicated launch blog (\"Modeling your product data faster with AI\").",
       "badges": [
@@ -101,7 +121,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 10,
       "title": "Checkout turns into a conversion engine",
       "body": "A heavy quarter for Checkout: Express Payments (one-click PayPal / Google Pay / Apple Pay), Drop-in payment UI (GA), Payment predicates, the Payment Intents API (GA), and Applications / Payment Integrations APIs to configure checkout without manual Merchant Center setup.",
       "badges": [
@@ -109,7 +129,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 11,
       "title": "Multi-cloud: Connect & Checkout land on AWS",
       "body": "commercetools Connect now runs inside a customer's existing AWS environment with full feature parity (previously Google Cloud only), and Checkout plus PSP connectors are supported on AWS natively — reducing architectural complexity and latency for enterprises standardized on AWS.",
       "badges": [
@@ -117,7 +137,7 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 12,
       "title": "Real-time inventory & cart accuracy at scale",
       "body": "Inventory Reservations (the new \"Reserve On Cart\" mode) hold stock from add-to-cart through checkout — built for fast-selling items at thousands of reservations a minute. Cart Freeze Strategies lock displayed price/discounts, Cart Locking lets support agents edit safely, and carts can now carry a Purchase Order number from the start.",
       "badges": [
@@ -125,7 +145,7 @@
       ]
     },
     {
-      "rank": 11,
+      "rank": 13,
       "title": "Unified retail: InStore puts POS on the commerce foundation",
       "body": "The September Monthly led with InStore, positioned as a modern enterprise POS that runs on the same foundation as commercetools' digital commerce. The pitch is to replace standalone store systems so carts, orders, promotions and customers are shared across store and online. commercetools backs it with \"The Retailer's Guide to Choosing a Modern POS Platform\" and recent POS releases (receipt QR codes, Swedish cash rounding). This opens a store-modernization conversation with retail clients that we haven't covered yet.",
       "badges": [
@@ -135,6 +155,48 @@
     }
   ],
   "releases": [
+    {
+      "product": "InStore — delegated refunds, refund module overrides & replaceable POS modules",
+      "date": "Nov 20–24, 2026",
+      "highlight": "Four InStore releases in a week: delegated refunds for unreceipted returns and custom payments (Nov 24), theme and UI-string overrides for the InStore_Refund module (Nov 23), and the option to replace the Search Transactions and Suspended Carts pages in InStore POS with your own modules, plus an automatic receipt when a cart is suspended (Nov 20). Builds on offline mode for take-with sales and cash (Oct 30) and refund method overrides (Nov 5).",
+      "source": "docs.commercetools.com/docs/release-notes",
+      "type": "Enhancement"
+    },
+    {
+      "product": "Change History — agent attribution (+ Feb 16, 2027 deprecations)",
+      "date": "Nov 18, 2026",
+      "highlight": "Changes made by internal agents (Promotions, Product Enrichment, Intake) and the Managed Commerce MCP are now attributed in the Change History API instead of showing an empty modifier. New attributedTo and externalUserId fields on ModifiedBy (set for changes after Oct 22, 2026) and new source filters (Import, Export, ManagedCommerceMCP, PromotionsAgent, ProductEnrichmentAgent, IntakeAgent). Deprecated on Feb 16, 2027: ModifiedBy id/type, the ImpEx source filter, and GraphQL lastModifiedBy customer/associate (use customerRef/associateRef). Not recorded on Audit Log Basic tier.",
+      "source": "docs.commercetools.com/api/releases/2026-11-18-added-agent-attribution-in-change-history",
+      "type": "Enhancement"
+    },
+    {
+      "product": "Platform Insights — AI Hub logs; Connect Deployment Logs endpoints deprecated",
+      "date": "Nov 6–10, 2026",
+      "highlight": "AI Hub logs can now be received through Platform Insights (Nov 10). Connect deployment logs move to Platform Insights too: the Deployment Logs endpoints will be removed from the Connect API after Jan 31, 2027 (Nov 6).",
+      "source": "docs.commercetools.com/docs/release-notes",
+      "type": "Enhancement"
+    },
+    {
+      "product": "Intake — start from a Shopping List",
+      "date": "Nov 4, 2026",
+      "highlight": "In the Merchant Center and through the Intake API, an existing Shopping List can now seed a Cart or Quote Request, so B2B reorders don't need products re-entered.",
+      "source": "docs.commercetools.com/api/releases/2026-11-04-intake-can-now-start-from-a-shopping-list",
+      "type": "Enhancement"
+    },
+    {
+      "product": "AI Hub — Google UCP cart capability & custom order URL",
+      "date": "Nov 3–4, 2026",
+      "highlight": "AI agents on Google surfaces can now create and manage carts in a commercetools Project before checkout using the UCP cart capability (Nov 3), and Google Checkout can use a customized order URL returned by the AI Hub webhook (Nov 4). Resources changed by the Product Enrichment Agent are now identifiable via a ProductEnrichmentAgent attribution source (Nov 3).",
+      "source": "docs.commercetools.com/agentic-commerce/releases/2026-11-03-cart-capability-for-the-google-module",
+      "type": "New product"
+    },
+    {
+      "product": "Modular Catalog in the Merchant Center",
+      "date": "Oct 27, 2026",
+      "highlight": "Products and Variants in Projects that use the Modular product catalog model can now be managed directly in the Merchant Center, removing a blocker for teams piloting the Modular model.",
+      "source": "docs.commercetools.com/merchant-center/releases/2026-10-27-modular-catalog-support-in-the-merchant-center",
+      "type": "Launch"
+    },
     {
       "product": "Commerce Integration Layer (GA) + Builders skill",
       "date": "Oct 15, 2026",
@@ -348,6 +410,30 @@
   ],
   "events": [
     {
+      "event": "Tech for Retail",
+      "when": "Mon Nov 30 – Tue Dec 1, 2026",
+      "focus": "commercetools on site at the retail tech show. Use it as a hook for unified-commerce and InStore conversations with French and EU retailers.",
+      "register": "https://commercetools.com/events/tech-for-retail"
+    },
+    {
+      "event": "B2B Online Europe 2026",
+      "when": "Wed Dec 2 – Thu Dec 3, 2026",
+      "focus": "B2B digital commerce event with commercetools attending. Same week as Royal Cyber Webinar #8 on B2B portal traps; reuse the FEGIME / Plieger wholesale proof points.",
+      "register": "https://commercetools.com/events/b2b-online-europe"
+    },
+    {
+      "event": "NRF 2027 — Retail's Big Show",
+      "when": "Sat Jan 9 – Tue Jan 12, 2027",
+      "focus": "commercetools C-suite, technical and product teams on site and taking meetings. Book joint customer meetings through the commercetools Partner Manager now.",
+      "register": "https://commercetools.com/events/nrf"
+    },
+    {
+      "event": "commercetools Customer Meet-up Paris",
+      "when": "Thu Mar 18, 2027",
+      "focus": "Customer meet-up for commercetools customers in France, built around real-world project stories.",
+      "register": "https://commercetools.com/events/commercetools-customer-meet-up-paris"
+    },
+    {
       "event": "Autonomous Commerce in Practice: From Tasks to Outcomes (commercetools × Google Cloud webinar)",
       "when": "On-demand · aired Wed Oct 28, 2026",
       "focus": "Kirti Lalwani (VP Engineering, commercetools) and Román Tejada (Google Cloud) on moving AI agents from tasks to outcomes across pricing, promotions, inventory and order intake — orchestration, audit trails and human-in-the-loop guardrails.",
@@ -364,12 +450,6 @@
       "when": "Partner-only · aired Thu Nov 12, 2026 · recording sent to registrants",
       "focus": "Refresh on commercetools InStore and its latest major innovation, plus an update on the newest Builders skills and how they change development. Follows earlier partner sessions on Builders, B2B, Agents, Agentic Commerce and the Commerce Integration Layer.",
       "register": "https://register.gotowebinar.com/rt/3448911147327613525"
-    },
-    {
-      "event": "commercetools at NRF, Shoptalk & 2027 regional partner meetups",
-      "when": "2027 · Dates TBC (ask the commercetools Partner Manager)",
-      "focus": "After 2026 partner summits in Munich, Amsterdam, Paris, Boston and Australia (Elevate Exchange), commercetools is planning 2027 regional meetups plus NRF and Shoptalk. Plan Royal Cyber attendance and joint customer meetings early.",
-      "register": "https://commercetools.com/events"
     },
     {
       "event": "Elevate — The Global Commerce Summit™ (regional meet-ups)",
@@ -393,7 +473,8 @@
         "Autonomous inventory & reordering agents with demand forecasting",
         "Autonomous campaigns, personalization and fulfillment routing",
         "Agent governance: identity, scope and human approval per agent",
-        "B2B procurement agents for routine reorders within set boundaries"
+        "B2B procurement agents for routine reorders within set boundaries",
+        "Agent attribution in Change History + AI Hub logs in Platform Insights (Nov 2026)"
       ],
       "link": "https://commercetools.com/products/agentic-commerce"
     },
@@ -401,6 +482,8 @@
       "horizon": "Now / near-term",
       "title": "Agentic Commerce (AgenticLift · AI Hub · Agent Gateway)",
       "items": [
+        "Meta Muse for Merchants — DXL live via commercetools (Nov 23)",
+        "Google Universal Cart — UCP cart capability in AI Hub (Nov 3)",
         "AgentSphere — build, register and govern commerce agents (verification, sandboxing, audit, kill switch)",
         "AgenticLift for brands on non-commercetools platforms",
         "AI Hub UCP product feeds and checkout in Google Gemini",
@@ -462,6 +545,24 @@
     }
   ],
   "blogOpportunities": [
+    {
+      "title": "Is your catalog ready for Meta Muse and Google's agent carts? A retailer checklist",
+      "body": "Use the DXL announcement and the Nov 3 UCP cart release as the news peg. Walk through what an AI shopping agent needs from commercetools: clean attributes, live price and stock, promotion rules agents can read, and order hand-off. Close with the Metafy AEO/GEO Accelerator as the fast path.",
+      "audience": "Retail e-commerce leads & product marketers",
+      "difficulty": "Beginner",
+      "engagement": 9,
+      "uniqueness": 8,
+      "composite": 8.9
+    },
+    {
+      "title": "Who changed my price? Auditing AI agents with commercetools Change History",
+      "body": "Explain the Nov 18 agent-attribution release with real queries: filter by PromotionsAgent or ManagedCommerceMCP, read attributedTo, and build an approval report. Include the Feb 16, 2027 deprecations as a migration checklist.",
+      "audience": "Solution architects & platform owners",
+      "difficulty": "Intermediate",
+      "engagement": 8,
+      "uniqueness": 9,
+      "composite": 8.6
+    },
     {
       "title": "Commerce Integration Layer explained: retire the per-project BFF",
       "body": "What the now-GA layer changes for delivery: one Experience API for web, app and agents, extensions via the CLI, observability via Platform Insights, no middleware to host, and no extra cost on Sphere. Show an SI's view — what we stop building, what we build instead, how the new Builders skill speeds implementation, and how Experience MCP readies the same contracts for shopping agents.",
@@ -602,6 +703,13 @@
   ],
   "linkedinPosts": [
     {
+      "title": "\"Your next customer might be an AI agent\" — DXL on Meta Muse",
+      "body": "DXL is now reachable through Meta's Muse shopping agent with commercetools. Royal Cyber angle: three things to fix in your catalog this quarter so agents can find, compare and buy from you.",
+      "audience": "Retail & D2C commerce leads",
+      "engagement": 9,
+      "uniqueness": 7
+    },
+    {
       "title": "\"Build the integration once\" — Commerce Integration Layer in one graphic",
       "body": "Storefront, app and AI agent → one Experience API → search, promotions, tax, payments, content. Hosted by commercetools, included with Sphere. Royal Cyber angle: delivery time goes to customer experience, not glue code.",
       "audience": "Architects & commerce leads",
@@ -684,77 +792,98 @@
   ],
   "immediateActions": [
     {
-      "rank": 1,
+      "title": "Brief delivery teams on two API deadlines",
+      "body": "Connect Deployment Logs endpoints go away after Jan 31, 2027 (switch to Platform Insights). Change History fields ModifiedBy id/type, the ImpEx filter and GraphQL lastModifiedBy customer/associate are deprecated Feb 16, 2027. Check every active project and add both to delivery checklists.",
+      "composite": 9.0,
+      "format": "Internal advisory",
+      "rank": 1
+    },
+    {
+      "title": "Publish a Meta Muse / Google agent-cart readiness POV",
+      "body": "Peg it to DXL (Nov 23) and the UCP cart release (Nov 3); offer the Metafy AEO/GEO Accelerator and the Agentic Commerce Readiness Assessment from Webinar #10 (Jan 13).",
+      "composite": 8.9,
+      "format": "Blog + LinkedIn",
+      "rank": 2
+    },
+    {
+      "title": "Book NRF 2027 joint meetings",
+      "body": "commercetools leadership is on site Jan 9–12, 2027. Agree target accounts with the Partner Manager before the holiday break.",
+      "composite": 8.6,
+      "format": "Partner ops",
+      "rank": 3
+    },
+    {
+      "rank": 4,
       "title": "Publish a Commerce Integration Layer point of view for SI-led builds",
       "body": "Now GA, included with Sphere at no extra cost, with a new Builders skill for implementation; position Royal Cyber's extensions and accelerators on top of the Experience API.",
       "composite": 8.8,
       "format": "Technical blog"
     },
     {
-      "rank": 2,
+      "rank": 5,
       "title": "Run the Q4 joint pipeline review with the commercetools Partner Manager",
       "body": "commercetools is asking partners to go through every open deal, agree a joint Q4 short list and share changes in timing, budget or decision-makers. Connect with commercetools in Crossbeam for account mapping if not already done.",
       "composite": 8.7,
       "format": "Partner ops"
     },
     {
-      "rank": 3,
+      "rank": 6,
       "title": "Set up Royal Cyber on the new commercetools Partner Portal (Introw)",
       "body": "Live since November (replaces Impartner). Use the Salesforce connector for joint-deal status, submit funding requests and customer success stories through portal forms, and pull refreshed sales assets and training links. Ask the EVA agent instead of searching.",
       "composite": 8.0,
       "format": "Partner ops"
     },
     {
-      "rank": 4,
+      "rank": 7,
       "title": "Publish the Promotions & Intake Agent GA explainer",
       "body": "Fresh GA news (Aug 28 / Aug 31) with demoable features; frame it with AgentSphere governance.",
       "composite": 8.9,
       "format": "Technical blog"
     },
     {
-      "rank": 5,
+      "rank": 8,
       "title": "Use the AI readiness stages to open Metafy AEO/GEO conversations",
       "body": "commercetools' \"invisible to buyable\" model is ready-made framing for the Metafy AEO/GEO Accelerator and the Nov 4 MetafyAI webinar follow-ups.",
       "composite": 8.5,
       "format": "Blog + LinkedIn"
     },
     {
-      "rank": 6,
+      "rank": 9,
       "title": "Flag the Product Projection Search deprecation to active projects",
       "body": "New Projects since Aug 31 cannot activate it — confirm all new builds use Product Search and note it in delivery checklists.",
       "composite": 8.0,
       "format": "Internal advisory"
     },
     {
-      "rank": 7,
+      "rank": 10,
       "title": "Ship the Sphere / Autonomous Commerce explainer",
       "body": "Define the category and the three pillars (headless foundation, agent orchestration, governance) tied to the June 9 launch and MosAIc preview.",
       "composite": 9.3,
       "format": "Technical blog"
     },
     {
-      "rank": 8,
+      "rank": 11,
       "title": "Publish the AgenticLift adoption guide + AI Hub / Gemini demo",
       "body": "Capture the breakout \"join AI shopping without replatforming\" theme with a concrete UCP-feed and Gemini-checkout walkthrough.",
       "composite": 8.4,
       "format": "Tutorial + demo"
     },
     {
-      "rank": 9,
+      "rank": 12,
       "title": "Commission the autonomous commerce stack whitepaper",
       "body": "Agent governance plus MACH as the enterprise differentiator while rivals are still assembling theirs.",
       "composite": 8.2,
       "format": "Whitepaper"
     },
     {
-      "rank": 10,
+      "rank": 13,
       "title": "Produce the SAP / Salesforce → commercetools migration playbook",
       "body": "Smart Data Modeler + Import API + Builders as a repeatable, lower-risk replatforming motion.",
       "composite": 7.8,
       "format": "Whitepaper"
     },
     {
-      "rank": 11,
+      "rank": 14,
       "title": "Draft the AWS Connect & Checkout deployment blog",
       "body": "Multi-cloud parity is fresh and underexploited; targets enterprises standardized on AWS.",
       "composite": 7.2,
@@ -762,11 +891,11 @@
     }
   ],
   "next7Days": [
-    "Book the Q4 pipeline review with the commercetools Partner Manager: walk every open joint deal, agree a Q4 short list, and request a Crossbeam connection if we aren't mapped yet.",
-    "Log in to the new Partner Portal (commercetools.introw.io): check Salesforce-synced deal status, and submit our strongest case studies and any funding requests through the portal forms.",
-    "Get the Nov 12 Partner Enablement Webinar recording (InStore refresh, new Builders skills) and brief retail and delivery teams; trial the new Commerce Integration Layer skill on a sandbox project.",
-    "Promote Royal Cyber Webinar #8 (Dec 2, B2B portal traps) using the FEGIME and Plieger wins as proof that wholesalers and distributors are moving to commercetools.",
-    "Publish the Commerce Integration Layer explainer with the GA and \"no extra cost on Sphere\" message.",
-    "Partner Program 2027 tiers, benefits and criteria arrive in January with our 2026 results; nothing to do yet, but keep case studies and certifications current."
+    "Run Webinar #8 on Wed Dec 2 (5 B2B Portal Traps) and log registrations, attendance and hand-raisers in the tracker the same day; send B2B Portal Trap Assessment offers within 24 hours.",
+    "Use B2B Online Europe (Dec 2–3) and Tech for Retail (Nov 30–Dec 1) for social posts tying FEGIME / Plieger wholesale wins to the webinar replay.",
+    "Send the delivery advisory: Connect Deployment Logs removal after Jan 31, 2027 and Change History deprecations on Feb 16, 2027.",
+    "Draft the Meta Muse / Google agent-cart readiness blog and the DXL LinkedIn post.",
+    "Final prep for Webinar #9 (Wed Dec 9, Compliance-Safe AEO for OTC & Wellness): speaker dry run and reminder emails.",
+    "Ask the commercetools Partner Manager for NRF 2027 meeting slots and finish the Q4 joint pipeline review."
   ]
 }

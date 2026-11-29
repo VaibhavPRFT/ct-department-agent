@@ -46,15 +46,15 @@
         "description": "A weekly read for content marketers, solution architects, commerce leads, and product marketers: the signals worth acting on across Sphere, AgenticLift, AI Hub, Composable Commerce, Checkout, Connect, and the Commerce MCP — each tied to a dated release, event, or roadmap item.",
         "stats": [
           {
-            "value": "11",
+            "value": "13",
             "label": "trends"
           },
           {
-            "value": "13",
+            "value": "15",
             "label": "blog ideas"
           },
           {
-            "value": "30",
+            "value": "36",
             "label": "releases"
           },
           {
@@ -68,14 +68,14 @@
       {
         "source": "Royal Cyber · Quarterly Plan Agent",
         "title": "commercetools Quarterly Plan",
-        "description": "A 2-quarter execution plan: Q3 drives the Autonomous Commerce & AgenticLift enablement program plus the SmartMigrate and AI-Native CPQ accelerators; Q4 builds Optimizely Connect and the Customer Service accelerator — month-by-month initiatives with owners and goals.",
+        "description": "A 3-quarter execution plan: Q3 ran the MetaFyAI + commercetools 6-week sales plan (Cycle 2); Q4 builds Optimizely Connect and the Customer Service Accelerator and delivers the December webinars; the Q1 2027 draft covers NRF, the last three webinars, Partner Program 2027 and API deadlines — month-by-month initiatives with owners and goals.",
         "stats": [
           {
-            "value": "2",
+            "value": "3",
             "label": "quarters"
           },
           {
-            "value": "61",
+            "value": "75",
             "label": "initiatives"
           }
         ],
@@ -85,7 +85,7 @@
       {
         "source": "Royal Cyber · Webinar Series Tracker",
         "title": "commercetools + MetafyAI Webinar Series",
-        "description": "12 Wednesday sessions from Oct 7, 2026 to Feb 3, 2027: the session schedule, this week's tasks by team, and the weekly review of risks and fixes.",
+        "description": "12 Wednesday sessions from Oct 7, 2026 to Feb 3, 2027: 7 past (results pending), Session #8 on Dec 2 next up — plus weekly tasks by team and the weekly review of risks and fixes.",
         "stats": [
           {
             "value": "12",
@@ -210,7 +210,7 @@
       "cta": "Visit commercetools.com",
       "href": "https://commercetools.com/commercetools-for-builders"
     },
-    "latestSweep": "Newsletter generated November 16, 2026 · Quarterly plan generated Aug 22, 2026."
+    "latestSweep": "Newsletter generated November 29, 2026 · Quarterly plan generated Nov 29, 2026 · Webinar tracker updated Nov 29, 2026."
   },
   "footer": {
     "copyright": "© 2026 Royal Cyber · commercetools Insights.",

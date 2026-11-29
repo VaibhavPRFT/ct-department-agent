@@ -4,7 +4,9 @@ import { useState } from "react";
 import StatusPill from "./StatusPill";
 
 export default function QuarterlyPlanView({ data }) {
-  const [active, setActive] = useState(0);
+  const [active, setActive] = useState(() =>
+    Math.max(0, data.quarters.findIndex((q) => q.current))
+  );
   const q = data.quarters[active];
 
   return (
