@@ -47,6 +47,33 @@ export default function NewsletterPage() {
         ]}
       />
 
+      <section className="container-page py-8">
+        <h2 className="mb-5 text-xl font-bold tracking-tight text-ink">
+          Royal Cyber News
+        </h2>
+        <div className="space-y-4">
+          {data.royalCyberNews.map((item, i) => (
+            <article key={i} className="card p-5">
+              <p className="text-xs text-ink-faint">{item.date}</p>
+              <h3 className="mt-1 text-base font-semibold text-ink">
+                {item.title}
+              </h3>
+              <p className="mt-2 max-w-4xl text-sm leading-relaxed text-ink-soft">
+                {item.body}
+              </p>
+              <a
+                className="mt-3 inline-block text-sm font-semibold text-brand-600 hover:underline"
+                href={item.link}
+                target="_blank"
+                rel="noreferrer"
+              >
+                {item.linkLabel} ↗
+              </a>
+            </article>
+          ))}
+        </div>
+      </section>
+
       <Section n="01" title="Top Emerging Trends">
         <p className="mb-4 max-w-3xl text-sm text-ink-faint">
           Clusters ranked by momentum (signal volume, recency weighting, and

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Royal Cyber — commercetools Quarterly Plan",
-    "generated": "Generated: Nov 29, 2026",
+    "generated": "Generated: Dec 25, 2026",
     "quartersLabel": "3 quarter(s)"
   },
   "quarters": [
@@ -480,10 +480,10 @@
       "title": "Royal Cyber — Q4 2026: Optimizely Connect & Customer Service Accelerator Build",
       "window": "Oct – Dec 2026",
       "subtitle": "Build the Optimizely Connect integration accelerator and expand the multi-tenant Customer Service Accelerator (CSA)",
-      "note": "Current quarter (as of Nov 29, 2026). Statuses below have not been updated since the seed run — owners should mark Oct/Nov items Done or In Progress. Added for December: webinar #8/#9 delivery, the Q4 joint pipeline review, and the Jan/Feb commercetools API deadlines.",
+      "note": "Current quarter (as of Dec 25, 2026; ends Dec 31). Royal Cyber reached Gold commercetools Implementation Partner status in December. The other statuses below have not been updated since the seed run — owners should mark items Done or In Progress before the Q4 retro.",
       "stats": {
-        "initiatives": 16,
-        "done": 0,
+        "initiatives": 17,
+        "done": 1,
         "open": 16
       },
       "tracks": [
@@ -638,6 +638,15 @@
         },
         {
           "month": "Dec",
+          "initiative": "commercetools Gold Implementation Partner status achieved and announced (Dec 14)",
+          "track": "Partnerships",
+          "owner": "Venky",
+          "department": "Partnerships",
+          "goal": "Gold status announced",
+          "status": "Done"
+        },
+        {
+          "month": "Dec",
           "initiative": "Q4 retro: build outcomes, pipeline and 2027 accelerator roadmap",
           "track": "Program",
           "owner": "All",
@@ -653,7 +662,7 @@
       "tab": "Q1 2027 (draft)",
       "title": "Royal Cyber — Q1 2027: Agentic Commerce Readiness, NRF & Partner Program 2027",
       "window": "Jan – Mar 2027",
-      "subtitle": "Turn the agentic-commerce news (Meta Muse, Google agent carts, agent attribution) into pipeline: NRF meetings, the last three webinars, and the 2027 partner tier review",
+      "subtitle": "Turn the agentic-commerce news (Meta Muse, Google agent carts, agent attribution) into pipeline: NRF meetings, the last three webinars, and the rollout of our Gold partner status",
       "note": "Draft built from known dates only (NRF, webinar schedule, partner program timing, commercetools API deadlines). Owners and goals are placeholders — confirm in the Q4 retro and re-run the Quarterly Plan Agent.",
       "tracks": [
         {
@@ -666,7 +675,7 @@
         },
         {
           "name": "Partnerships",
-          "description": "NRF joint meetings, Partner Program 2027 tier review, Paris customer meet-up."
+          "description": "NRF joint meetings, Gold partner rollout, Partner Program 2027 review, Paris customer meet-up."
         },
         {
           "name": "Practice",
@@ -703,11 +712,20 @@
         },
         {
           "month": "Jan",
-          "initiative": "Review Partner Program 2027 tiers, benefits and criteria against our 2026 results; plan certifications and case-study submissions",
+          "initiative": "Roll out Gold partner status: commercetools partner directory, royalcyber.com, pitch decks, flyers, proposal templates and email signatures",
+          "track": "GTM & Marketing",
+          "owner": "Pooja",
+          "department": "Marketing",
+          "goal": "No Silver references left",
+          "status": "To Do"
+        },
+        {
+          "month": "Jan",
+          "initiative": "Review Partner Program 2027 benefits and criteria as a Gold partner: use the Gold benefits, and plan the certifications and case studies needed to keep the tier",
           "track": "Partnerships",
           "owner": "Venky",
           "department": "Partnerships",
-          "goal": "Tier gap plan agreed",
+          "goal": "Gold benefits and retention plan agreed",
           "status": "To Do"
         },
         {
@@ -775,9 +793,9 @@
         }
       ],
       "stats": {
-        "initiatives": 11,
+        "initiatives": 12,
         "done": 0,
-        "open": 11
+        "open": 12
       }
     }
   ]

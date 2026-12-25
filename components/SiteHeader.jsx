@@ -22,6 +22,15 @@ export default function SiteHeader() {
             </span>
           </span>
         </Link>
+        <a
+          href={site.partner.href}
+          target="_blank"
+          rel="noreferrer"
+          title={site.partner.status}
+          className="w-fit flex-none whitespace-nowrap rounded-full border border-accent px-3 py-1 text-xs font-semibold text-accent hover:bg-white/10"
+        >
+          {site.partner.badge}
+        </a>
         <nav className="flex flex-wrap items-center gap-1 text-sm">
           {site.nav.map((item) => (
             <NavLink key={item.href} href={item.href}>

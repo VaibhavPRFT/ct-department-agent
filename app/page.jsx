@@ -82,6 +82,24 @@ export default function DashboardPage() {
       </section>
 
       <div className="container-page py-10">
+        <section className="mb-6 rounded-2xl bg-gradient-to-r from-brand-900 via-brand-800 to-brand-600 p-6 text-white">
+          <p className="text-xs font-semibold text-accent">
+            Announced {site.partner.announced}
+          </p>
+          <h2 className="mt-1 text-xl font-bold">{site.partner.headline}</h2>
+          <p className="mt-2 max-w-3xl text-sm leading-relaxed text-brand-50">
+            {site.partner.body}
+          </p>
+          <a
+            href={site.partner.href}
+            target="_blank"
+            rel="noreferrer"
+            className="mt-4 inline-flex items-center gap-1 rounded-full bg-accent px-4 py-2 text-sm font-semibold text-ink hover:bg-accent-600"
+          >
+            {site.partner.cta} <span aria-hidden>↗</span>
+          </a>
+        </section>
+
         <div className="grid gap-6 md:grid-cols-2">
           {dashboard.cards.map((card, i) => (
             <DashboardCard key={i} card={card} />

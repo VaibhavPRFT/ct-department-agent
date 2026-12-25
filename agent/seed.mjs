@@ -122,6 +122,7 @@ export async function seed({ stamp = false } = {}) {
     newsletter.meta.generated = `Generated ${human}`;
     plan.meta.generated = `Generated: ${human}`;
     site.dashboard.latestSweep = `Newsletter generated ${human} · Quarterly plan generated ${human}.`;
+    site.lastUpdated = human;
     log.info(`Stamped generated dates to ${human}`);
   }
 
